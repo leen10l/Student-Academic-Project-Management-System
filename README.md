@@ -1,6 +1,4 @@
 # Student-Academic-Project-Management-System
-A web-based system for managing academic projects, tasks, and team progress.
-# Student Academic Management System
 
 ## Project Overview
 A web-based platform designed to help students manage their academic group projects and tasks in one place.
